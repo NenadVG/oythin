@@ -1,0 +1,15 @@
+{
+    "authorized_devices": [],
+    "statistics": {
+        "total_devices": 0,
+        "active_devices": 0,
+        "blocked_devices": 0,
+        "last_unauthorized_attempt": null,
+        "unauthorized_attempts": 0
+    },
+    "settings": {
+        "auto_start": true,
+        "alarm_enabled": true,
+        "shutdown_enabled": true
+    }
+}
